@@ -41,6 +41,7 @@ This project demonstrates how to build and deploy a machine learning pipeline wi
 
 ## Project Structure
 
+```
 EndToEndMLOpsAWSDocker/
 ├── .github/
 │   └── workflows/
@@ -93,6 +94,7 @@ EndToEndMLOpsAWSDocker/
      └── test.csv
 
 ---
+```
 
 ## Prerequisites
 
